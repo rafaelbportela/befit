@@ -649,6 +649,18 @@ h1 {
     width: min(100% - 32px, 1160px);
   }
 
+  .site-header {
+    padding: 12px 0;
+  }
+
+  .site-header.scrolled {
+    padding: 8px 0;
+  }
+
+  .nav-shell {
+    gap: 12px;
+  }
+
   .brand-mark {
     width: 48px;
     height: 48px;
@@ -658,36 +670,68 @@ h1 {
     font-size: 1.7rem;
   }
 
+  .brand small {
+    font-size: 0.64rem;
+    letter-spacing: 0.06em;
+  }
+
   .hero {
     min-height: auto;
-    padding: 112px 0 58px;
+    padding: 104px 0 46px;
   }
 
   .hero-bg {
     background:
-      linear-gradient(180deg, rgba(5, 5, 5, 0.72), rgba(5, 5, 5, 0.95) 66%, var(--black)),
+      linear-gradient(180deg, rgba(5, 5, 5, 0.78), rgba(5, 5, 5, 0.96) 64%, var(--black)),
       url("assets/hero-befit.png") center top / cover no-repeat;
   }
 
   h1 {
-    font-size: clamp(5rem, 28vw, 7rem);
+    font-size: clamp(4.4rem, 25vw, 6rem);
+  }
+
+  .hero-slogan {
+    margin-bottom: 14px;
+    font-size: clamp(1.8rem, 9vw, 2.6rem);
   }
 
   .hero-text {
     font-size: 1rem;
+    max-width: 38ch;
+    margin-bottom: 22px;
   }
 
-  .btn,
   .hero-actions {
     width: 100%;
   }
 
+  .btn {
+    width: 100%;
+    min-height: 52px;
+    padding-inline: 16px;
+  }
+
   .mascot-card {
     max-width: none;
+    padding: 18px;
   }
 
   .section {
-    padding: 76px 0;
+    padding: 64px 0;
+  }
+
+  .section-copy h2,
+  .section-heading h2,
+  .cup-grid h2,
+  .final-shell h2 {
+    margin-bottom: 14px;
+    font-size: clamp(2.35rem, 14vw, 3.6rem);
+  }
+
+  .section-copy p,
+  .cup-grid p,
+  .final-shell p {
+    font-size: 0.98rem;
   }
 
   .mini-stats,
@@ -695,16 +739,142 @@ h1 {
     grid-template-columns: 1fr;
   }
 
+  .mini-stats {
+    margin-top: 24px;
+  }
+
   .product-card {
-    min-height: 260px;
+    min-height: 240px;
+    padding: 20px;
+  }
+
+  .product-card h3 {
+    font-size: 2.1rem;
   }
 
   .ticker span {
-    padding-inline: 24px;
-    font-size: 1.3rem;
+    padding-inline: 20px;
+    font-size: 1.1rem;
+  }
+
+  .proof {
+    padding: 58px 0;
+  }
+
+  .proof-item {
+    padding: 20px;
+  }
+
+  .cup-band {
+    padding: 58px 0;
   }
 
   .final-cta {
     background-attachment: scroll;
+    padding: 84px 0;
+  }
+
+  .footer-grid {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 24px, 1160px);
+  }
+
+  .site-header {
+    padding: 10px 0;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  .brand-mark {
+    width: 44px;
+    height: 44px;
+  }
+
+  .brand strong {
+    font-size: 1.45rem;
+  }
+
+  .brand small {
+    font-size: 0.58rem;
+  }
+
+  .menu-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .hero {
+    padding: 98px 0 40px;
+  }
+
+  .hero-grid {
+    gap: 20px;
+  }
+
+  h1 {
+    font-size: clamp(4rem, 26vw, 5.2rem);
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-badge {
+    width: 100%;
+  }
+
+  .mascot-card {
+    padding: 16px;
+  }
+
+  .mascot-card strong {
+    font-size: 1.7rem;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .split,
+  .hero-grid,
+  .cup-grid {
+    gap: 24px;
+  }
+
+  .mini-stats div {
+    min-height: 104px;
+  }
+
+  .product-card {
+    min-height: 220px;
+  }
+
+  .product-icon {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 22px;
+  }
+
+  .proof-grid {
+    gap: 12px;
+  }
+
+  .proof-item {
+    gap: 10px;
+  }
+
+  .final-shell h2 {
+    font-size: clamp(2.1rem, 15vw, 3rem);
+  }
+
+  .site-footer {
+    padding: 28px 0;
   }
 }

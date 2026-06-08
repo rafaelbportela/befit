@@ -35,6 +35,21 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", () => setMenu(false));
   });
 
+  document.addEventListener("click", (event) => {
+    const clickedInsideMenu = menu.contains(event.target);
+    const clickedButton = button.contains(event.target);
+
+    if (window.innerWidth <= 980 && !clickedInsideMenu && !clickedButton) {
+      setMenu(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      setMenu(false);
+    }
+  });
+
   window.addEventListener("resize", () => {
     if (window.innerWidth > 980) {
       setMenu(false);
